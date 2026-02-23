@@ -1,0 +1,243 @@
+export const CATEGORIES = [
+  "I feel nothing",
+  "I resent the people I care for",
+  "I'm high-functioning but exhausted",
+  "I don't think I deserve help",
+  "I drink more than people realise",
+  "I survived, but I'm not okay",
+  "I'm scared I ruined my life",
+  "Grief nobody sees",
+  "Loneliness in a crowd",
+  "Other",
+];
+
+export const AGE_RANGES = [
+  "Under 18",
+  "18-24",
+  "25-34",
+  "35-44",
+  "45-54",
+  "55-64",
+  "65+",
+  "Prefer not to say",
+];
+
+export const UK_REGIONS = [
+  "London",
+  "South East",
+  "South West",
+  "East of England",
+  "East Midlands",
+  "West Midlands",
+  "North East",
+  "North West",
+  "Yorkshire and the Humber",
+  "Wales",
+  "Scotland",
+  "Northern Ireland",
+  "Prefer not to say",
+];
+
+export const CRISIS_RESOURCES = [
+  {
+    name: "Samaritans",
+    description: "24/7 emotional support for anyone in distress.",
+    phone: "116 123",
+    url: "https://www.samaritans.org",
+  },
+  {
+    name: "Crisis Text Line (Shout)",
+    description: "Free, confidential, 24/7 text support.",
+    phone: "Text SHOUT to 85258",
+    url: "https://giveusashout.org",
+  },
+  {
+    name: "Mind",
+    description: "Mental health information and support.",
+    phone: "0300 123 3393",
+    url: "https://www.mind.org.uk",
+  },
+  {
+    name: "Campaign Against Living Miserably (CALM)",
+    description: "Support for men. Helpline and webchat.",
+    phone: "0800 58 58 58",
+    url: "https://www.thecalmzone.net",
+  },
+  {
+    name: "Papyrus (Under 35)",
+    description: "Prevention of young suicide.",
+    phone: "0800 068 4141",
+    url: "https://www.papyrus-uk.org",
+  },
+];
+
+export const CATEGORY_DESCRIPTIONS = {
+  "I feel nothing":
+    "Numbness isn't laziness. It's often your mind's way of protecting you from too much at once. You're not broken. You're buffering.",
+  "I resent the people I care for":
+    "Caring for someone while resenting them is one of the most isolating feelings. It doesn't make you a bad person. It makes you human.",
+  "I'm high-functioning but exhausted":
+    "You show up. You perform. No one would guess. But inside you're running on fumes. Being capable doesn't mean you're okay.",
+  "I don't think I deserve help":
+    "The voice that says 'others have it worse' is lying to you. Your pain counts. Full stop.",
+  "I drink more than people realise":
+    "Not every struggle with alcohol looks like rock bottom. Sometimes it looks like a normal Tuesday night. That's still valid.",
+  "I survived, but I'm not okay":
+    "Survival is not the same as recovery. You made it through something. That doesn't mean you have to be fine now.",
+  "I'm scared I ruined my life":
+    "The fear of irreversible damage is paralysing. But you're still here. And 'here' still has direction.",
+  "Grief nobody sees":
+    "Not all grief comes with a funeral. Lost friendships, lost identities, lost futures — they all count.",
+  "Loneliness in a crowd":
+    "You can be surrounded by people and still feel completely alone. That contradiction is real, and it's painful.",
+  "Other":
+    "If none of these fit, that's okay. Your experience doesn't need a label to be valid.",
+};
+
+export const SAMPLE_POSTS = [
+  {
+    id: 1,
+    title: null,
+    body: "I smile at work every single day. I laugh at the jokes, I hit my targets, I mentor the new starters. Then I get home and I sit in the car for 40 minutes because I can't face going inside. Nobody knows. Nobody would believe it.",
+    category: "I'm high-functioning but exhausted",
+    ageRange: "35-44",
+    region: "North West",
+    contentWarning: false,
+    reactions: { relate: 847, thankYou: 312, hearYou: 589 },
+    createdAt: "2026-02-18T22:15:00Z",
+  },
+  {
+    id: 2,
+    title: "I care for my mum full-time",
+    body: "She has dementia. She doesn't know who I am most days. I love her more than anything but some mornings I wake up and feel nothing but anger. Not at her. At everything. At the life I was supposed to have. I feel guilty writing this.",
+    category: "I resent the people I care for",
+    ageRange: "25-34",
+    region: "Wales",
+    contentWarning: false,
+    reactions: { relate: 1203, thankYou: 876, hearYou: 1567 },
+    createdAt: "2026-02-17T01:30:00Z",
+  },
+  {
+    id: 3,
+    title: null,
+    body: "I got through it. The thing everyone says is the hardest part. I survived. But I don't feel relieved. I feel hollow. Like the emergency is over but nobody told my body. I keep waiting to feel normal again.",
+    category: "I survived, but I'm not okay",
+    ageRange: "18-24",
+    region: "London",
+    contentWarning: false,
+    reactions: { relate: 2104, thankYou: 534, hearYou: 1891 },
+    createdAt: "2026-02-16T14:20:00Z",
+  },
+  {
+    id: 4,
+    title: "It's not rock bottom",
+    body: "I drink every night. Not a lot. Just enough. Enough to not feel the evening. Enough to blur the edges. I'm not an alcoholic. I hold down my job. I pay my bills. But I haven't had a sober evening in 18 months and I don't know how to stop without admitting something I'm not ready to admit.",
+    category: "I drink more than people realise",
+    ageRange: "25-34",
+    region: "South East",
+    contentWarning: false,
+    reactions: { relate: 3021, thankYou: 1245, hearYou: 2103 },
+    createdAt: "2026-02-15T23:45:00Z",
+  },
+  {
+    id: 5,
+    title: null,
+    body: "I have friends. I have a partner. I live in a busy city. And I am so unbelievably lonely I could scream. The worst part is I don't even know what's missing. Everyone's right there. But I feel like I'm behind glass.",
+    category: "Loneliness in a crowd",
+    ageRange: "25-34",
+    region: "London",
+    contentWarning: false,
+    reactions: { relate: 1876, thankYou: 432, hearYou: 1654 },
+    createdAt: "2026-02-14T20:10:00Z",
+  },
+  {
+    id: 6,
+    title: "I made a decision at 19 and I can't undo it",
+    body: "Every single day I think about it. I can't go back. I can't fix it. I can't even talk about it because people would say 'that was years ago, move on.' But it shaped everything after it. And I'm still living in the aftermath.",
+    category: "I'm scared I ruined my life",
+    ageRange: "25-34",
+    region: "Prefer not to say",
+    contentWarning: false,
+    reactions: { relate: 2567, thankYou: 1087, hearYou: 2234 },
+    createdAt: "2026-02-13T03:20:00Z",
+  },
+  {
+    id: 7,
+    title: null,
+    body: "My best friend moved abroad two years ago. We still text. But I lost the only person who actually saw me. Nobody died. There's no funeral. There's no sympathy card. But I grieve that friendship every day.",
+    category: "Grief nobody sees",
+    ageRange: "18-24",
+    region: "Scotland",
+    contentWarning: false,
+    reactions: { relate: 1432, thankYou: 654, hearYou: 1102 },
+    createdAt: "2026-02-12T18:30:00Z",
+  },
+  {
+    id: 8,
+    title: "I haven't cried in years",
+    body: "I genuinely cannot remember the last time I felt something strongly enough to cry. I know things are wrong. I know I should be affected. But it's like someone turned the volume down on everything. I function. I just don't feel.",
+    category: "I feel nothing",
+    ageRange: "35-44",
+    region: "East Midlands",
+    contentWarning: false,
+    reactions: { relate: 1987, thankYou: 765, hearYou: 1543 },
+    createdAt: "2026-02-11T21:00:00Z",
+  },
+  {
+    id: 9,
+    title: null,
+    body: "Everyone around me seems to be getting help. Going to therapy. Taking medication. Talking about it openly. And I sit there thinking I don't deserve to take up that space. My problems aren't real enough. I wasn't hurt badly enough. I'm just... not enough for help.",
+    category: "I don't think I deserve help",
+    ageRange: "18-24",
+    region: "Yorkshire and the Humber",
+    contentWarning: false,
+    reactions: { relate: 3456, thankYou: 1567, hearYou: 2876 },
+    createdAt: "2026-02-10T16:45:00Z",
+  },
+  {
+    id: 10,
+    title: "My partner thinks I'm fine",
+    body: "We live together. We share a bed. They ask me how my day was and I say 'fine' and they believe me. I don't know if that makes them oblivious or if I'm just that good at hiding it. Either way, I'm drowning in the same room as them.",
+    category: "I'm high-functioning but exhausted",
+    ageRange: "25-34",
+    region: "North East",
+    contentWarning: false,
+    reactions: { relate: 2789, thankYou: 1034, hearYou: 2456 },
+    createdAt: "2026-02-09T02:15:00Z",
+  },
+  {
+    id: 11,
+    title: null,
+    body: "I volunteer at a food bank. I organise charity events. I'm the one people call when they need support. But I can't ask for any of it back. The moment I need something, I freeze. Like I only exist to give.",
+    category: "I don't think I deserve help",
+    ageRange: "45-54",
+    region: "West Midlands",
+    contentWarning: false,
+    reactions: { relate: 1654, thankYou: 876, hearYou: 1321 },
+    createdAt: "2026-02-08T19:30:00Z",
+  },
+  {
+    id: 12,
+    title: "Saturday nights",
+    body: "I tell people I'm busy. I'm not busy. I just can't face another night of pretending to enjoy myself. The noise. The small talk. The performance of being okay. So I stay in and stare at the ceiling and at least that's honest.",
+    category: "Loneliness in a crowd",
+    ageRange: "18-24",
+    region: "London",
+    contentWarning: false,
+    reactions: { relate: 2134, thankYou: 567, hearYou: 1876 },
+    createdAt: "2026-02-07T23:50:00Z",
+  },
+];
+
+export const DAILY_REFLECTIONS = [
+  "Pause for 30 seconds. Take one breath. Nothing else required.",
+  "You don't have to solve anything right now. Being here is enough.",
+  "Whatever you're carrying — you don't have to carry it perfectly.",
+  "There is no right way to feel today.",
+  "You made it to today. That counts.",
+  "Not everything that weighs on you needs to be fixed tonight.",
+  "It's okay to not be okay. It's also okay to be partly okay.",
+  "Slow is still moving.",
+  "You don't owe anyone an explanation for what you feel.",
+  "Rest is not failure.",
+];

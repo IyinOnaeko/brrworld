@@ -1,0 +1,59 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+enum PostStatus {
+  PENDING
+  APPROVED
+  REJECTED
+  FLAGGED
+}
+
+enum ReactionType {
+  RELATE
+  THANK_YOU
+  HEAR_YOU
+}
+
+model Post {
+  id             String     @id @default(cuid())
+  title          String?
+  body           String
+  category       String
+  ageRange       String?
+  region         String?
+  contentWarning Boolean    @default(false)
+  status         PostStatus @default(PENDING)
+  moderatorNote  String?
+  createdAt      DateTime   @default(now())
+  updatedAt      DateTime   @updatedAt
+  reactions      Reaction[]
+
+  @@index([status])
+  @@index([category])
+  @@index([createdAt])
+}
+
+model Reaction {
+  id        String       @id @default(cuid())
+  type      ReactionType
+  postId    String
+  post      Post         @relation(fields: [postId], references: [id], onDelete: Cascade)
+  sessionId String
+  createdAt DateTime     @default(now())
+
+  @@unique([postId, sessionId, type])
+  @@index([postId])
+}
+
+model Admin {
+  id        String   @id @default(cuid())
+  username  String   @unique
+  password  String
+  createdAt DateTime @default(now())
+}
